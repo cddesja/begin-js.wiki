@@ -113,3 +113,10 @@ example_variable = 100;
 - Assignment may be initialized at the same time as they are declared.
 - `myVar++;` and `myVar--;` increment by 1 and decrement by 1. Can be placed before as well.
 - Can also increment by a certain value, `myVar += 6; Can do this with `-` and `*` as well.
+
+- to get user input: `prompt();`
+- to write to the HTML page: `document.write()`
+- to have a pop-dialog (annoying): `alert();`
+- For logical operations: AND (`&&`), OR (`||`), and NOT (`!(degCent < 100)`).
+- Enclose a value in `Number()` to force the value of an object to be a number.
+
